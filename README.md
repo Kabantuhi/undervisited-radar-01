@@ -16,7 +16,8 @@ games most likely to pass 100,000 visits within the following 30 days.
   from the sustained level and growth and compared with the visits still needed.
 - **Gradient boosting:** 120 depth-2 trees over 12 features (projected gain/need,
   sustained level, cleaned slopes, spike measures, favorites share, session length,
-  age, visits, last-day momentum), fitted on the 12 public practice snapshots.
+  age, visits, last-day momentum), fitted on the 12 public practice snapshots; the fitted weights are shipped
+as the text data file `model.json` next to `main.py`.
 - **Nothing-week gate:** when the whole platform's daily visits are flat (log-slope
   of total daily visits < 0.01), the program outputs an empty list — a week where
   nothing breaks out is passed only by an empty list.
